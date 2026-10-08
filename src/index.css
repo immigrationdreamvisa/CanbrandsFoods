@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cobalt: #2457E7;
+  --color-cobalt-dark: #1b45bd;
+  --color-cobalt-light: #416ff5;
+  --color-lime: #C9F36A;
+  --color-lime-dark: #b3df53;
+  --color-ice: #EDF3FF;
+  --color-navy: #14223B;
+  --color-navy-dark: #0D1626;
+  --color-navy-light: #1E3154;
+  --color-neutral-light: #F4F5F7;
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #14223B;
+  background-color: #FFFFFF;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Subtle blueprint grid for lab aesthetic */
+.lab-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(36, 87, 231, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 87, 231, 0.05) 1px, transparent 1px);
+}
+
+.lab-dot-pattern {
+  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(36, 87, 231, 0.12) 1.5px, transparent 1.5px);
+}

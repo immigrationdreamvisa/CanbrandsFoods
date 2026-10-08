@@ -1,0 +1,6 @@
+{
+  "name": "Canbrands Specialty Foods",
+  "description": "Dedicated gluten-free contract manufacturing, product development, and turnkey solutions in Mississauga, Ontario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
