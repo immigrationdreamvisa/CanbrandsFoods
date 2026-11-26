@@ -14,6 +14,7 @@ import { ProductCapabilitiesPage } from './pages/ProductCapabilitiesPage';
 import { SpecialtyDietsPage } from './pages/SpecialtyDietsPage';
 import { QualityCertificationsPage } from './pages/QualityCertificationsPage';
 import { ContactPage } from './pages/ContactPage';
+import { CareersPage } from './pages/CareersPage';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageId>('home');
@@ -39,7 +40,9 @@ export default function App() {
         'capabilities',
         'specialty-diets',
         'quality',
-        'contact'
+        'contact',
+        'careers',
+        'verify-offer'
       ];
 
       if (validPages.includes(hash as PageId)) {
@@ -125,6 +128,14 @@ export default function App() {
             onNavigate={navigateTo}
             preselectedCategory={contactPreselectedCategory}
           />
+        )}
+
+        {currentPage === 'careers' && (
+          <CareersPage onNavigate={navigateTo} initialTab="jobs" />
+        )}
+
+        {currentPage === 'verify-offer' && (
+          <CareersPage onNavigate={navigateTo} initialTab="verify" />
         )}
       </main>
 

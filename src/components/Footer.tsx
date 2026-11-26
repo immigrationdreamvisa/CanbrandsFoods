@@ -115,6 +115,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 </button>
               </li>
               <li>
+                <button onClick={() => handleNav('careers')} className="hover:text-white transition-colors flex items-center gap-1.5">
+                  <span>Careers & Verification</span>
+                  <span className="px-1.5 py-0.2 bg-[#2457E7] text-[10px] text-white font-bold rounded">Hiring</span>
+                </button>
+              </li>
+              <li>
                 <button onClick={() => handleNav('contact')} className="hover:text-white transition-colors">
                   Contact Mississauga Plant
                 </button>

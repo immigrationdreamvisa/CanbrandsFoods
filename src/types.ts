@@ -7,7 +7,9 @@ export type PageId =
   | 'capabilities'
   | 'specialty-diets'
   | 'quality'
-  | 'contact';
+  | 'contact'
+  | 'careers'
+  | 'verify-offer';
 
 export interface ProductCategory {
   id: string;

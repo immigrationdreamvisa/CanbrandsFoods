@@ -25,7 +25,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
         <div className="flex items-center justify-between h-20">
           
           {/* Zone 1: Brand Wordmark (Single Text Element / Authentic Logo Identity) */}
-          <div className="flex items-center">
+          <div className="flex items-center shrink-0 mr-4">
             <button
               onClick={() => handleNavClick('home')}
               className="flex items-center text-left group focus-visible:outline-2 focus-visible:outline-[#2457E7] cursor-pointer"
@@ -33,16 +33,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
               <img
                 src="/logo-black.webp"
                 alt="Canbrands Specialty Foods Inc."
-                className="h-10 sm:h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+                className="h-9 sm:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
               />
             </button>
           </div>
 
           {/* Zone 2: Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#14223B]">
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-6 text-xs xl:text-sm font-medium text-[#14223B]">
             <button
               onClick={() => handleNavClick('home')}
-              className={`transition-colors py-1 relative hover:text-[#2457E7] ${
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
                 currentPage === 'home'
                   ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
                   : 'text-[#334155]'
@@ -53,7 +53,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
 
             <button
               onClick={() => handleNavClick('about')}
-              className={`transition-colors py-1 relative hover:text-[#2457E7] ${
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
                 currentPage === 'about'
                   ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
                   : 'text-[#334155]'
@@ -70,14 +70,14 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
             >
               <button
                 onClick={() => handleNavClick('capabilities')}
-                className={`flex items-center gap-1.5 transition-colors py-1 hover:text-[#2457E7] ${
+                className={`flex items-center gap-1 transition-colors py-1.5 whitespace-nowrap hover:text-[#2457E7] ${
                   currentPage === 'capabilities' || currentPage === 'contract-manufacturing' || currentPage === 'specialty-diets'
                     ? 'text-[#2457E7] font-semibold'
                     : 'text-[#334155]'
                 }`}
               >
                 <span>Capabilities</span>
-                <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${capabilitiesDropdownOpen ? 'rotate-180 text-[#2457E7]' : ''}`} />
+                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${capabilitiesDropdownOpen ? 'rotate-180 text-[#2457E7]' : ''}`} />
               </button>
 
               {/* Dropdown Menu */}
@@ -126,7 +126,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
 
             <button
               onClick={() => handleNavClick('product-development')}
-              className={`transition-colors py-1 relative hover:text-[#2457E7] ${
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
                 currentPage === 'product-development'
                   ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
                   : 'text-[#334155]'
@@ -137,7 +137,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
 
             <button
               onClick={() => handleNavClick('turnkey-solutions')}
-              className={`transition-colors py-1 relative hover:text-[#2457E7] ${
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
                 currentPage === 'turnkey-solutions'
                   ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
                   : 'text-[#334155]'
@@ -148,7 +148,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
 
             <button
               onClick={() => handleNavClick('quality')}
-              className={`transition-colors py-1 relative hover:text-[#2457E7] ${
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
                 currentPage === 'quality'
                   ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
                   : 'text-[#334155]'
@@ -156,13 +156,25 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
             >
               Quality & Certifications
             </button>
+
+            {/* Single Unified Careers & Offer Verification Nav Item */}
+            <button
+              onClick={() => handleNavClick('careers')}
+              className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
+                currentPage === 'careers' || currentPage === 'verify-offer'
+                  ? 'text-[#2457E7] font-semibold after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-[#2457E7]'
+                  : 'text-[#334155]'
+              }`}
+            >
+              Careers & Verification
+            </button>
           </nav>
 
           {/* Zone 3: Primary Action */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden sm:flex items-center shrink-0">
             <button
               onClick={() => handleNavClick('contact')}
-              className="inline-flex items-center justify-center px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white bg-[#2457E7] hover:bg-[#1b45bd] active:scale-[0.98] transition-all rounded-sm shadow-sm whitespace-nowrap cursor-pointer"
+              className="inline-flex items-center justify-center px-4 xl:px-5 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#2457E7] hover:bg-[#1b45bd] active:scale-[0.98] transition-all rounded-sm shadow-sm whitespace-nowrap cursor-pointer"
             >
               <span>Let's Talk</span>
               <ArrowUpRight className="w-3.5 h-3.5 ml-1.5" />
@@ -255,6 +267,14 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
             }`}
           >
             Quality & Certifications
+          </button>
+          <button
+            onClick={() => handleNavClick('careers')}
+            className={`block w-full text-left py-2 px-3 rounded-md text-base font-medium ${
+              currentPage === 'careers' || currentPage === 'verify-offer' ? 'bg-[#EDF3FF] text-[#2457E7] font-bold' : 'text-[#14223B]'
+            }`}
+          >
+            Careers & Verification
           </button>
           <button
             onClick={() => handleNavClick('contact')}
