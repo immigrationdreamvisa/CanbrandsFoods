@@ -157,7 +157,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
               Quality & Certifications
             </button>
 
-            {/* Single Unified Careers & Offer Verification Nav Item */}
+            {/* Single Unified Careers Nav Item */}
             <button
               onClick={() => handleNavClick('careers')}
               className={`transition-colors py-1.5 relative whitespace-nowrap hover:text-[#2457E7] ${
@@ -166,7 +166,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                   : 'text-[#334155]'
               }`}
             >
-              Careers & Verification
+              Careers
             </button>
           </nav>
 
@@ -274,7 +274,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
               currentPage === 'careers' || currentPage === 'verify-offer' ? 'bg-[#EDF3FF] text-[#2457E7] font-bold' : 'text-[#14223B]'
             }`}
           >
-            Careers & Verification
+            Careers
           </button>
           <button
             onClick={() => handleNavClick('contact')}
